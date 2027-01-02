@@ -36,7 +36,7 @@
 	Complex pattern: only its description can be edited here.	რთული ნიმუში: აქ მხოლოდ მისი აღწერის რედაქტირებაა შესაძლებელი.
 	Current linetype: {name}	ხაზის მიმდინარე ტიპი: {name}
 	Current multiline style: {style}	მულტიხაზის მიმდინარე სტილი: {style}
-	Current object scale	მიმდინარე ობიექტის მასშტაბი
+	Current object scale	ახალი ობიექტების მასშტაბი
 	Dash pattern	წყვეტილი ხაზის ნიმუში
 	Delete linetype	ხაზის ტიპის წაშლა
 	Dimension style's	ზომის სტილის მიხედვით
@@ -380,10 +380,10 @@
 	Reverse direction	მიმართულების შებრუნება
 	Specify maximum length of arc	მიუთითეთ რკალის მაქსიმალური სიგრძე
 	Erase polyline?	წაიშალოს ტეხილი?
-	Back	უკნიდან
+	Back	უკან
 	Bring to front	წინა პლანზე გადმოტანა
 	Enter object ordering option	შეიყვანეთ ობიექტების რიგის ვარიანტი
-	Front	წინიდან
+	Front	წინ
 	Select reference objects	მონიშნეთ საყრდენი ობიექტები
 	Combine layer property changes into one undo step?	გაერთიანდეს შრის თვისებების ცვლილებები დაბრუნების ერთ ნაბიჯად?
 	Combine zooms and pans into one undo step?	გაერთიანდეს მასშტაბისა და პანორამის ცვლილებები დაბრუნების ერთ ნაბიჯად?
@@ -865,7 +865,6 @@
 	Edit Attributes	ატრიბუტების რედაქტირება
 	Tag: {tag}	ტეგი: {tag}
 	Values typed at the command line work too	მნიშვნელობების აკრეფა ბრძანების სტრიქონშიც შეგიძლიათ
-	({} times)	 ({}-ჯერ)
 	A recovery copy of the open drawing with unsaved changes was autosaved.	შეუნახავი ცვლილებების მქონე ღია ნახაზის აღდგენის ასლი ავტომატურად შეინახა.
 	Autosave failed	ავტოშენახვა ვერ მოხერხდა
 	CADCraft could not write a recovery copy, so recent changes would be lost if the app stopped now.	CADCraft-მა აღდგენის ასლის ჩაწერა ვერ შეძლო, ამიტომ აპლიკაცია ახლა რომ გაჩერდეს, ბოლო ცვლილებები დაიკარგება.
@@ -874,11 +873,12 @@
 	Keep the files and ask again next time	ფაილების შენარჩუნება და შემდეგ ჯერზე ხელახლა კითხვა
 	Nothing needed autosaving.	ავტოშენახვა არაფერს დასჭირდა.
 	Opened drawings have no file name: save them to keep them.	გახსნილ ნახაზებს ფაილის სახელი არ აქვს: მათ შესანარჩუნებლად შეინახეთ ისინი.
-	Recovery copies of {k} drawings with unsaved changes were autosaved.	შეუნახავი ცვლილებების მქონე {k} ნახაზის აღდგენის ასლები ავტომატურად შეინახა.
+	Recovery copies of {count} drawings with unsaved changes were autosaved.	შეუნახავი ცვლილებების მქონე {count} ნახაზის აღდგენის ასლები ავტომატურად შეინახა.
 	Save your work and restart CADCraft. Recovery copies are offered at the next start if needed.	შეინახეთ ნამუშევარი და გადატვირთეთ CADCraft. საჭიროების შემთხვევაში აღდგენის ასლებს შემდეგ გაშვებაზე შემოგთავაზებთ.
 	Save your work. Autosave tries again after the SAVETIME interval; its folder is in Options.	შეინახეთ ნამუშევარი. ავტოშენახვა ხელახლა SAVETIME ინტერვალის შემდეგ სცდის; მისი საქაღალდე პარამეტრებშია მითითებული.
 	The graphics device stopped working (a driver reset or a GPU that stopped responding). CADCraft can't draw again until it restarts.	გრაფიკულმა მოწყობილობამ მუშაობა შეწყვიტა (დრაივერი გადაიტვირთა ან GPU აღარ პასუხობს). გადატვირთვამდე CADCraft ხატვას ვეღარ შეძლებს.
-	The graphics driver reported an error{times}. CADCraft kept running, but the drawing may not display correctly.	გრაფიკის დრაივერმა შეცდომა შეატყობინა{times}. CADCraft მუშაობას აგრძელებს, მაგრამ ნახაზი შეიძლება სწორად არ ჩანდეს.
+	The graphics driver reported an error. CADCraft kept running, but the drawing may not display correctly.	გრაფიკის დრაივერმა შეცდომა შეატყობინა. CADCraft მუშაობას აგრძელებს, მაგრამ ნახაზი შეიძლება სწორად არ ჩანდეს.
+	The graphics driver reported an error ({count} times). CADCraft kept running, but the drawing may not display correctly.	გრაფიკის დრაივერმა შეცდომა შეატყობინა ({count}-ჯერ). CADCraft მუშაობას აგრძელებს, მაგრამ ნახაზი შეიძლება სწორად არ ჩანდეს.
 	Base radius	ფუძის რადიუსი
 	Delta Z	დელტა Z
 	Major radius	დიდი რადიუსი
@@ -916,7 +916,7 @@
 	No drawing needed a new recovery copy.	აღდგენის ახალი ასლი არცერთ ნახაზს არ დასჭირდა.
 	Part of CADCraft failed, and the app kept running.	CADCraft-ის ნაწილში შეცდომა მოხდა, მაგრამ აპლიკაცია მუშაობას აგრძელებს.
 	Part of CADCraft keeps failing, so it can't continue.	CADCraft-ის ნაწილში შეცდომა მეორდება, ამიტომ მუშაობის გაგრძელება შეუძლებელია.
-	Report: {}	ანგარიში: {}
+	Report: {path}	ანგარიში: {path}
 	Type something to find	აკრიფეთ საძებნი ტექსტი
 	Add line family	ხაზების ჯგუფის დამატება
 	Capture square tile from drawing	კვადრატული ფილის აღება ნახაზიდან
@@ -974,8 +974,8 @@
 	{n} sheets	{n} ფურცელი
 	{n} sheets in one PDF, each with its own page setup (change them in the Page Setup Manager):	{n} ფურცელი ერთ PDF-ში, თითოეული გვერდის საკუთარი პარამეტრებით (შეცვალეთ გვერდის პარამეტრების მენეჯერში):
 	{sheet} (prints only this sheet)	{sheet} (იბეჭდება მხოლოდ ეს ფურცელი)
-	Apply changes to existing references	ცვლილებების გამოყენება ბლოკის არსებულ ჩასმებზე
-	Bring every reference in line with these definitions	ბლოკის ყველა ჩასმის ამ განსაზღვრებებთან შესაბამისობაში მოყვანა
+	Apply changes to existing references	ცვლილებების გამოყენება ბლოკის არსებულ ეგზემპლარებზე
+	Bring every reference in line with these definitions	ბლოკის ყველა ეგზემპლარის ამ განსაზღვრებებთან შესაბამისობაში მოყვანა
 	Modes	რეჟიმები
 	This drawing has no blocks with attributes.	ამ ნახაზში ატრიბუტებიანი ბლოკები არ არის.
 	<style overrides>	<სტილის ლოკალური ცვლილებები>
@@ -1111,7 +1111,7 @@
 	The default template and the automatic save file location are on Open and Save.	ნაგულისხმევი შაბლონი და ავტომატური შენახვის ფაილის მდებარეობა მითითებულია გვერდზე „გახსნა და შენახვა“.
 	Attributes	ატრიბუტები
 	Multiline: edit it with Edit Attributes	მრავალსტრიქონიანი: შეცვალეთ „ატრიბუტების რედაქტირებაში“
-	Not changed (edit them one reference at a time, in Edit Attributes): {tags}	არ შეიცვალა (შეცვალეთ ბლოკის თითოეულ ჩასმაში ცალ-ცალკე, „ატრიბუტების რედაქტირებაში“): {tags}
+	Not changed (edit them one reference at a time, in Edit Attributes): {tags}	არ შეიცვალა (შეცვალეთ ბლოკის თითოეულ ეგზემპლარში ცალ-ცალკე, „ატრიბუტების რედაქტირებაში“): {tags}
 	Rename Drawing Objects...	ნახაზის ობიექტების სახელის შეცვლა...
 	The attributes changed: the value was not applied.	ატრიბუტები შეიცვალა: მნიშვნელობა არ გამოყენებულა.
 	{property}: that value can't be used here.	{property}: ამ მნიშვნელობის აქ გამოყენება შეუძლებელია.
@@ -2749,3 +2749,77 @@ menu	View	ხედი
 	Scroll tabs left	ჩანართების გადაადგილება მარცხნივ
 	Scroll tabs right	ჩანართების გადაადგილება მარჯვნივ
 	Exit	გასვლა
+	A picture of {width} × {height} pixels, kept in the drawing	{width} × {height} პიქსელის გამოსახულება, ინახება ნახაზში
+	A table of {rows} × {columns} cells	ცხრილი: {rows} × {columns} უჯრა
+	Align Viewport to Points	ხედვის არის გასწორება წერტილებზე
+	Another command started while the file dialog was open; choose Insert ▸ Drawing File... again.	სანამ ფაილის დიალოგი ღია იყო, სხვა ბრძანება დაიწყო; ხელახლა აირჩიეთ „ჩასმა ▸ ნახაზის ფაილი...“.
+	Answer the question about the open hyperlink first.	ჯერ უპასუხეთ შეკითხვას ბმულის გახსნის შესახებ.
+	Close Text Style	ტექსტის სტილის დახურვა
+	Close comparison	შედარების დახურვა
+	Cmd+Enter to apply	გამოსაყენებლად: Cmd+Enter
+	Color:	ფერი:
+	Colors...	ფერები...
+	Context:	კონტექსტი:
+	Coordinate format	კოორდინატების ფორმატი
+	Coordinate origin	კოორდინატების სათავე
+	Copy Address	მისამართის კოპირება
+	Ctrl+click or Shift+click pick several layouts	რამდენიმე განლაგების ასარჩევად გამოიყენეთ Ctrl+დაწკაპუნება ან Shift+დაწკაპუნება
+	Drawing File...	ნახაზის ფაილი...
+	Drawing Objects	ნახაზის ობიექტები
+	Drawing Objects at Original Coordinates	ნახაზის ობიექტები საწყის კოორდინატებზე
+	Drawing Window Colors	ნახაზის ფანჯრის ფერები
+	Enter at most 10 angles.	შეიყვანეთ არაუმეტეს 10 კუთხისა.
+	Grip	სახელური
+	Hyperlink	ბმული
+	Insert a Drawing File...	ნახაზის ფაილის ჩასმა...
+	Interface element:	ინტერფეისის ელემენტი:
+	Layer Not Deleted	შრე არ წაიშალა
+	Layer States	შრეების მდგომარეობები
+	List Drawings	ნახაზების სია
+	Menu bar	მენიუს ზოლი
+	Only objects copied in this window can be chosen here. Use Ctrl+V to paste text and pictures from the clipboard.	აქ მხოლოდ ამ ფანჯარაში კოპირებული ობიექტების არჩევა შეიძლება. გაცვლის ბუფერიდან ტექსტისა და გამოსახულებების ჩასასმელად გამოიყენეთ Ctrl+V.
+	Open Hyperlink	ბმულის გახსნა
+	Open Hyperlink...	ბმულის გახსნა...
+	Open this drawing?	გაიხსნას ეს ნახაზი?
+	Open this page in the web browser?	გაიხსნას ეს გვერდი ვებბრაუზერში?
+	Paste Special	სპეციალური ჩასმა
+	Paste Special...	სპეციალური ჩასმა...
+	Paste the clipboard as:	გაცვლის ბუფერის შიგთავსის ჩასმა როგორც:
+	Pick the insertion point of {name} on the drawing.	აირჩიეთ ნახაზზე ჩასმის წერტილი ბლოკისთვის „{name}“.
+	Picture	გამოსახულება
+	Place a DWG or DXF file in this drawing as a block; its place, scale and rotation are asked on the drawing	DWG ან DXF ფაილის ამ ნახაზში ბლოკად განთავსება; მის ადგილს, მასშტაბსა და შემობრუნებას ნახაზზე მიუთითებთ
+	Point Size	წერტილის ზომა
+	Preview:	წინასწარი ნახვა:
+	Restore Element	ელემენტის აღდგენა
+	Restore Interface	ინტერფეისის აღდგენა
+	Restore all contexts	ყველა კონტექსტის აღდგენა
+	SVG draws the whole sheet at 1:1: Extents, Fit to paper and the scale do not apply	SVG მთელ ფურცელს 1:1 მასშტაბით ხატავს: „საზღვრები“, „ფურცელში ჩატევა“ და მასშტაბი არ მოქმედებს
+	Scrolling on a trackpad or touch mouse zooms	სენსორულ პანელზე ან სენსორულ მაუსზე გადახვევა მასშტაბს ცვლის
+	Select Color	ფერის არჩევა
+	Set Size Relative to Screen	ზომის დაყენება ეკრანის მიმართ
+	Set Size in Absolute Units	ზომის დაყენება აბსოლუტურ ერთეულებში
+	Show the Model tab, or work inside a viewport, to pick the window there	ფანჯრის იქ ასარჩევად გახსენით „მოდელის“ ჩანართი ან იმუშავეთ ხედვის არეში
+	Show this layout's sheet, outside its viewports, to pick the window there	ფანჯრის იქ ასარჩევად გადადით ამ განლაგების ფურცელზე, ხედვის არეების გარეთ
+	Synchronize Viewports	ხედვის არეების სინქრონიზაცია
+	The address is too long to open.	მისამართი გასახსნელად ზედმეტად გრძელია.
+	The boundary picks belong to another drawing or space.	საზღვრისთვის არჩეული წერტილები სხვა ნახაზს ან სივრცეს ეკუთვნის.
+	The clipboard's cells can't be pasted as a table: {reason}.	გაცვლის ბუფერის უჯრების ცხრილად ჩასმა შეუძლებელია: {reason}.
+	The clipboard's text can't be pasted as text: {reason}.	გაცვლის ბუფერის ტექსტის ტექსტად ჩასმა შეუძლებელია: {reason}.
+	The drawing could not be inserted.	ნახაზის ჩასმა ვერ მოხერხდა.
+	The picture on the clipboard is too large to paste.	გაცვლის ბუფერში არსებული გამოსახულება ჩასასმელად ზედმეტად დიდია.
+	The window was picked in another tab: the plot area is unchanged.	ფანჯარა სხვა ჩანართში აირჩა: ბეჭდვის არე არ შეცვლილა.
+	There is no drawing file at {path}.	მისამართზე {path} ნახაზის ფაილი არ არის.
+	There is no file dialog here: type -INSERT and the drawing's path.	აქ ფაილის დიალოგი არ არის: აკრიფეთ -INSERT და ნახაზის გზა.
+	There is no file system here to open a drawing from.	აქ ფაილური სისტემა არ არის, საიდანაც ნახაზი გაიხსნებოდა.
+	There is no file system here: a drawing file can't be inserted. Open it and copy what you need instead.	აქ ფაილური სისტემა არ არის: ნახაზის ფაილის ჩასმა შეუძლებელია. სანაცვლოდ გახსენით ის და დააკოპირეთ, რაც გჭირდებათ.
+	There is nothing on the clipboard to paste into the drawing.	გაცვლის ბუფერში ნახაზში ჩასასმელი არაფერია.
+	Turn off	გამორთვა
+	Turn on	ჩართვა
+	Turned off, it pans the drawing. Turned on, hold Shift to pan. It does not change how turning a mouse wheel zooms.	როცა გამორთულია, ნახაზს პანორამით ამოძრავებს. როცა ჩართულია, პანორამისთვის დაჭერილი გეჭიროთ Shift. მაუსის ბორბლით მასშტაბის ცვლაზე არ მოქმედებს.
+	Write to this mail address?	დაიწეროს წერილი ამ მისამართზე?
+	built-in, off	ჩაშენებული, გამორთული
+	{entry} is not a number.	{entry} რიცხვი არ არის.
+	{name} is already a block in this drawing, so its definition is placed, not the file's (to replace it, type -INSERT and the file's path). Pick the insertion point.	„{name}“ ამ ნახაზში ბლოკად უკვე არსებობს, ამიტომ თავსდება მისი განსაზღვრება და არა ფაილისა (ჩასანაცვლებლად აკრიფეთ -INSERT და ფაილის გზა). აირჩიეთ ჩასმის წერტილი.
+	{name} is drawn far from its base point, so its lower left corner goes where you click. To have it at its own coordinates, use INSERT with this name at {base} afterwards.	„{name}“ თავისი საბაზო წერტილიდან შორს არის დახაზული, ამიტომ იქ, სადაც დააწკაპებთ, მისი ქვედა მარცხენა კუთხე მოხვდება. საკუთარ კოორდინატებზე დასასმელად შემდეგ გამოიყენეთ INSERT ამ სახელით და წერტილით {base}.
+	{name} options	{name}: პარამეტრები
+	{shortcut} is reserved for Restore Interface. Your shortcut for {command} was removed.	{shortcut} დაჯავშნილია ბრძანებისთვის „ინტერფეისის აღდგენა“. თქვენი მალსახმობი ბრძანებისთვის {command} მოიხსნა.
