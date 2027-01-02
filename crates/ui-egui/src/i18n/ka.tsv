@@ -36,7 +36,7 @@
 	Complex pattern: only its description can be edited here.	რთული ნიმუში: აქ მხოლოდ მისი აღწერის რედაქტირებაა შესაძლებელი.
 	Current linetype: {name}	ხაზის მიმდინარე ტიპი: {name}
 	Current multiline style: {style}	მულტიხაზის მიმდინარე სტილი: {style}
-	Current object scale	მიმდინარე ობიექტის მასშტაბი
+	Current object scale	ახალი ობიექტების მასშტაბი
 	Dash pattern	წყვეტილი ხაზის ნიმუში
 	Delete linetype	ხაზის ტიპის წაშლა
 	Dimension style's	ზომის სტილის მიხედვით
@@ -380,10 +380,10 @@
 	Reverse direction	მიმართულების შებრუნება
 	Specify maximum length of arc	მიუთითეთ რკალის მაქსიმალური სიგრძე
 	Erase polyline?	წაიშალოს ტეხილი?
-	Back	უკნიდან
+	Back	უკან
 	Bring to front	წინა პლანზე გადმოტანა
 	Enter object ordering option	შეიყვანეთ ობიექტების რიგის ვარიანტი
-	Front	წინიდან
+	Front	წინ
 	Select reference objects	მონიშნეთ საყრდენი ობიექტები
 	Combine layer property changes into one undo step?	გაერთიანდეს შრის თვისებების ცვლილებები დაბრუნების ერთ ნაბიჯად?
 	Combine zooms and pans into one undo step?	გაერთიანდეს მასშტაბისა და პანორამის ცვლილებები დაბრუნების ერთ ნაბიჯად?
@@ -865,7 +865,6 @@
 	Edit Attributes	ატრიბუტების რედაქტირება
 	Tag: {tag}	ტეგი: {tag}
 	Values typed at the command line work too	მნიშვნელობების აკრეფა ბრძანების სტრიქონშიც შეგიძლიათ
-	({} times)	 ({}-ჯერ)
 	A recovery copy of the open drawing with unsaved changes was autosaved.	შეუნახავი ცვლილებების მქონე ღია ნახაზის აღდგენის ასლი ავტომატურად შეინახა.
 	Autosave failed	ავტოშენახვა ვერ მოხერხდა
 	CADCraft could not write a recovery copy, so recent changes would be lost if the app stopped now.	CADCraft-მა აღდგენის ასლის ჩაწერა ვერ შეძლო, ამიტომ აპლიკაცია ახლა რომ გაჩერდეს, ბოლო ცვლილებები დაიკარგება.
@@ -874,11 +873,12 @@
 	Keep the files and ask again next time	ფაილების შენარჩუნება და შემდეგ ჯერზე ხელახლა კითხვა
 	Nothing needed autosaving.	ავტოშენახვა არაფერს დასჭირდა.
 	Opened drawings have no file name: save them to keep them.	გახსნილ ნახაზებს ფაილის სახელი არ აქვს: მათ შესანარჩუნებლად შეინახეთ ისინი.
-	Recovery copies of {k} drawings with unsaved changes were autosaved.	შეუნახავი ცვლილებების მქონე {k} ნახაზის აღდგენის ასლები ავტომატურად შეინახა.
+	Recovery copies of {count} drawings with unsaved changes were autosaved.	შეუნახავი ცვლილებების მქონე {count} ნახაზის აღდგენის ასლები ავტომატურად შეინახა.
 	Save your work and restart CADCraft. Recovery copies are offered at the next start if needed.	შეინახეთ ნამუშევარი და გადატვირთეთ CADCraft. საჭიროების შემთხვევაში აღდგენის ასლებს შემდეგ გაშვებაზე შემოგთავაზებთ.
 	Save your work. Autosave tries again after the SAVETIME interval; its folder is in Options.	შეინახეთ ნამუშევარი. ავტოშენახვა ხელახლა SAVETIME ინტერვალის შემდეგ სცდის; მისი საქაღალდე პარამეტრებშია მითითებული.
 	The graphics device stopped working (a driver reset or a GPU that stopped responding). CADCraft can't draw again until it restarts.	გრაფიკულმა მოწყობილობამ მუშაობა შეწყვიტა (დრაივერი გადაიტვირთა ან GPU აღარ პასუხობს). გადატვირთვამდე CADCraft ხატვას ვეღარ შეძლებს.
-	The graphics driver reported an error{times}. CADCraft kept running, but the drawing may not display correctly.	გრაფიკის დრაივერმა შეცდომა შეატყობინა{times}. CADCraft მუშაობას აგრძელებს, მაგრამ ნახაზი შეიძლება სწორად არ ჩანდეს.
+	The graphics driver reported an error. CADCraft kept running, but the drawing may not display correctly.	გრაფიკის დრაივერმა შეცდომა შეატყობინა. CADCraft მუშაობას აგრძელებს, მაგრამ ნახაზი შეიძლება სწორად არ ჩანდეს.
+	The graphics driver reported an error ({count} times). CADCraft kept running, but the drawing may not display correctly.	გრაფიკის დრაივერმა შეცდომა შეატყობინა ({count}-ჯერ). CADCraft მუშაობას აგრძელებს, მაგრამ ნახაზი შეიძლება სწორად არ ჩანდეს.
 	Base radius	ფუძის რადიუსი
 	Delta Z	დელტა Z
 	Major radius	დიდი რადიუსი
@@ -916,7 +916,7 @@
 	No drawing needed a new recovery copy.	აღდგენის ახალი ასლი არცერთ ნახაზს არ დასჭირდა.
 	Part of CADCraft failed, and the app kept running.	CADCraft-ის ნაწილში შეცდომა მოხდა, მაგრამ აპლიკაცია მუშაობას აგრძელებს.
 	Part of CADCraft keeps failing, so it can't continue.	CADCraft-ის ნაწილში შეცდომა მეორდება, ამიტომ მუშაობის გაგრძელება შეუძლებელია.
-	Report: {}	ანგარიში: {}
+	Report: {path}	ანგარიში: {path}
 	Type something to find	აკრიფეთ საძებნი ტექსტი
 	Add line family	ხაზების ჯგუფის დამატება
 	Capture square tile from drawing	კვადრატული ფილის აღება ნახაზიდან
@@ -974,8 +974,8 @@
 	{n} sheets	{n} ფურცელი
 	{n} sheets in one PDF, each with its own page setup (change them in the Page Setup Manager):	{n} ფურცელი ერთ PDF-ში, თითოეული გვერდის საკუთარი პარამეტრებით (შეცვალეთ გვერდის პარამეტრების მენეჯერში):
 	{sheet} (prints only this sheet)	{sheet} (იბეჭდება მხოლოდ ეს ფურცელი)
-	Apply changes to existing references	ცვლილებების გამოყენება ბლოკის არსებულ ჩასმებზე
-	Bring every reference in line with these definitions	ბლოკის ყველა ჩასმის ამ განსაზღვრებებთან შესაბამისობაში მოყვანა
+	Apply changes to existing references	ცვლილებების გამოყენება ბლოკის არსებულ ეგზემპლარებზე
+	Bring every reference in line with these definitions	ბლოკის ყველა ეგზემპლარის ამ განსაზღვრებებთან შესაბამისობაში მოყვანა
 	Modes	რეჟიმები
 	This drawing has no blocks with attributes.	ამ ნახაზში ატრიბუტებიანი ბლოკები არ არის.
 	<style overrides>	<სტილის ლოკალური ცვლილებები>
@@ -1111,7 +1111,7 @@
 	The default template and the automatic save file location are on Open and Save.	ნაგულისხმევი შაბლონი და ავტომატური შენახვის ფაილის მდებარეობა მითითებულია გვერდზე „გახსნა და შენახვა“.
 	Attributes	ატრიბუტები
 	Multiline: edit it with Edit Attributes	მრავალსტრიქონიანი: შეცვალეთ „ატრიბუტების რედაქტირებაში“
-	Not changed (edit them one reference at a time, in Edit Attributes): {tags}	არ შეიცვალა (შეცვალეთ ბლოკის თითოეულ ჩასმაში ცალ-ცალკე, „ატრიბუტების რედაქტირებაში“): {tags}
+	Not changed (edit them one reference at a time, in Edit Attributes): {tags}	არ შეიცვალა (შეცვალეთ ბლოკის თითოეულ ეგზემპლარში ცალ-ცალკე, „ატრიბუტების რედაქტირებაში“): {tags}
 	Rename Drawing Objects...	ნახაზის ობიექტების სახელის შეცვლა...
 	The attributes changed: the value was not applied.	ატრიბუტები შეიცვალა: მნიშვნელობა არ გამოყენებულა.
 	{property}: that value can't be used here.	{property}: ამ მნიშვნელობის აქ გამოყენება შეუძლებელია.
